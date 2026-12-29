@@ -30,5 +30,5 @@ Estudiante de **Ingeniería de Sistemas (7.º semestre)** en Colombia, enfocado 
 ### Contacto
 
 - **Correo:** mutisnikolas@gmail.com
+- **LinkedIn:** [linkedin.com/in/nikolas-mutis](https://www.linkedin.com/in/nikolas-mutis/)
 - **GitHub:** [github.com/NikolasMutis](https://github.com/NikolasMutis)
-<!-- Agrega aquí tu enlace de LinkedIn cuando quieras mostrarlo -->
