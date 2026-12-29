@@ -14,10 +14,10 @@ Estudiante de **Ingeniería de Sistemas (7.º semestre)** en Colombia, enfocado 
 
 ### Proyectos destacados
 
-| Proyecto | Descripción | Stack | Demo |
+| Proyecto | Descripción y mi rol | Stack | Demo |
 | :--- | :--- | :--- | :--- |
-| **[ParkNow](https://github.com/NikolasMutis/ParkNow)** | Plataforma full-stack para consultar y gestionar disponibilidad de parqueaderos en tiempo real en Ipiales. Incluye mapas interactivos, roles (`admin` / `superadmin`), 6 triggers/funciones PL/pgSQL, 14 políticas RLS y migraciones SQL versionadas. | React, Vite, Leaflet, PostgreSQL / Supabase, Vercel | [Ver demo](https://park-now-rho.vercel.app) |
-| **[Jardines Floverzul](https://github.com/NikolasMutis/jardines-floverzul-web)** | Sitio web comercial y panel administrativo para gestión de catálogo de plantas, promociones y solicitudes PQRS con control de acceso por roles (`admin` / `empleado`) y carga de imágenes. | React 19, Vite, React Router, Supabase, Vercel | [Ver demo](https://jardines-floverzul-web.vercel.app) |
+| **[ParkNow](https://github.com/NikolasMutis/ParkNow)** | Plataforma colaborativa para consultar y gestionar parqueaderos en tiempo real en Ipiales. **Mi rol:** Backend, Supabase (PostgreSQL, 6 funciones/triggers PL/pgSQL, 14 políticas RLS y migraciones SQL), configuración de GitHub, corrección de errores y pruebas funcionales. | PostgreSQL / Supabase, React, Vite, Leaflet, Vercel | [Ver demo](https://park-now-rho.vercel.app) |
+| **[Jardines Floverzul](https://github.com/NikolasMutis/jardines-floverzul-web)** | Sitio web comercial y panel administrativo (catálogo, promociones y PQRS con roles `admin` / `empleado`). **Mi rol:** Backend, Supabase (BD, Auth, Storage y servicios), configuración de GitHub (ramas/PRs), corrección de errores y pruebas funcionales. | Supabase, React 19, Vite, React Router, Vercel | [Ver demo](https://jardines-floverzul-web.vercel.app) |
 
 ---
 
