@@ -14,16 +14,11 @@ Estudiante de **Ingeniería de Sistemas (7.º semestre)** en Colombia, enfocado 
 
 ### Proyectos destacados
 
-| Proyecto | Descripción y mi rol | Stack | Demo |
+| Proyecto | Descripción y mi rol | Stack | Enlace |
 | :--- | :--- | :--- | :--- |
+| **[DeskFlow API](https://github.com/NikolasMutis/deskflow-api)** | **Proyecto Backend + DevOps:** API REST de Mesa de Ayuda y Gestión de Tickets con autenticación JWT, RBAC (`USER`/`AGENT`/`ADMIN`), motor de SLA, comentarios internos/públicos, métricas, Swagger/OpenAPI, migraciones PostgreSQL, Docker multi-stage y CI en GitHub Actions. | Node.js, TypeScript, Express, PostgreSQL, Docker, GitHub Actions, Vitest | [Ver repositorio](https://github.com/NikolasMutis/deskflow-api) |
 | **[ParkNow](https://github.com/NikolasMutis/ParkNow)** | Plataforma colaborativa para consultar y gestionar parqueaderos en tiempo real en Ipiales. **Mi rol:** Backend, Supabase (PostgreSQL, 6 funciones/triggers PL/pgSQL, 14 políticas RLS y migraciones SQL), configuración de GitHub, corrección de errores y pruebas funcionales. | PostgreSQL / Supabase, React, Vite, Leaflet, Vercel | [Ver demo](https://park-now-rho.vercel.app) |
 | **[Jardines Floverzul](https://github.com/NikolasMutis/jardines-floverzul-web)** | Sitio web comercial y panel administrativo (catálogo, promociones y PQRS con roles `admin` / `empleado`). **Mi rol:** Backend, Supabase (BD, Auth, Storage y servicios), configuración de GitHub (ramas/PRs), corrección de errores y pruebas funcionales. | Supabase, React 19, Vite, React Router, Vercel | [Ver demo](https://jardines-floverzul-web.vercel.app) |
-
----
-
-### Próximamente en este portafolio
-
-- **API Backend con Node.js + TypeScript + PostgreSQL + Docker + CI/CD:** servicio REST con arquitectura en capas, autenticación JWT, documentación OpenAPI/Swagger, pruebas automatizadas, contenedores Docker y pipeline en GitHub Actions.
 
 ---
 
